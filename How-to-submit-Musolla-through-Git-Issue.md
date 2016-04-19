@@ -23,6 +23,7 @@
   "maleCapacity": 0,
   "femaleCapacity": 0,
   "remarks": "{REMARKS IF ANY (OPTIONAL)}",
+  "submitterName": "{YOUR NAME}",
   "createdAt": "",
   "updatedAt": ""
 }
