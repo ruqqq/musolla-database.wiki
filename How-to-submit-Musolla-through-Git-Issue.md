@@ -18,6 +18,7 @@
   "directions": "{EXTRA INFO ON GETTING THERE (OPTIONAL}",
   "level": "{LEVEL OF THE MUSOLLA}",
   "toiletLevel": "{LEVEL OF TOILET NEAREST TO MUSOLLA (OPTIONAL)}",
+  "provisions": "{PROVISIONS PROVIDED (OPTIONAL)}",
   "unisexCapacity": 0,
   "maleCapacity": 0,
   "femaleCapacity": 0,
