@@ -1,6 +1,7 @@
 1. Go to https://github.com/ruqqq/musolla-database/issues
 2. Click `New issue`
-3. Copy below text, fill in the stuffs in {...} blocks and paste into the issue text box. Enclose the whole text with ``` characters.
+3. Set label as `newmusolla`
+4. Copy below text, fill in the stuffs in {...} blocks and paste into the issue text box. Enclose the whole text with ``` characters.
 
 ```
 {
